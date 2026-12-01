@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyond the Canvas</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.3.3/lib/p5.min.js"></script>
+  <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+  <script src="https://craignyu.github.io/aframep5/libraries/aframep5-v2.4.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="sketch.js"></script>
+</head>
+<body>
+  <header id="heading">
+    <span>VIRTUAL EXHIBITION / 01</span>
+    <h1>Beyond the Canvas</h1>
+    <p>Between the sky and the ornamental world</p>
+  </header>
+  <aside id="info" aria-live="polite">
+    <strong id="art-title">Explore the exhibition</strong>
+    <p id="art-description">WASD / arrow keys to move. Drag to look around. Click an artwork to learn more.</p>
+  </aside>
+  <a-scene id="VRScene">
+    
+<a-assets id="VRAssets">
+  <img id="earth" crossorigin="anonymous" src="earth.jpg">
+  <img id="eclipse" crossorigin="anonymous" src="eclipse.jpg">
+  <img id="moon" crossorigin="anonymous" src="moon.jpg">
+  <img id="clouds" crossorigin="anonymous" src="clouds.jpg">
+
+<img id="hiddenmoon" crossorigin="anonymous" src="hiddenmoon.jpg">
+<img id="dreamer" crossorigin="anonymous" src="dreamer.jpg">
+
+</a-assets>
+
+  </a-scene>
+</body>
+</html>

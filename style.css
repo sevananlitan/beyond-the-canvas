@@ -1,0 +1,8 @@
+html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #23343a; }
+#heading, #info { position: fixed; z-index: 5; color: #f3e8d2; background: rgba(20, 32, 36, .91); border: 1px solid #a68a59; padding: 14px 18px; pointer-events: none; }
+#heading { top: 15px; left: 15px; max-width: calc(100vw - 70px); }
+#heading span { font: 10px Arial, sans-serif; letter-spacing: 2px; color: #d2b57e; }
+h1 { font: 28px Georgia, serif; margin: 5px 0; }
+#heading p, #info p { font: 13px/1.5 Arial, sans-serif; margin: 4px 0 0; }
+#info { bottom: 18px; left: 15px; max-width: min(350px, calc(100vw - 90px)); }
+#info strong { font: 18px Georgia, serif; }
